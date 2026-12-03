@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://www.arobaglobal.com/">
 <title>Aroba</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Aroba scores every CTV ad break on viewer focus and brand fit, so platforms can sell their best breaks at a premium and prove where ads ran.">
+<meta name="description" content="Aroba's video AI scores every CTV ad break on viewer focus and brand fit, so platforms can sell their best breaks at a premium and prove where ads ran.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='36 16 48 48'%3E%3Cpath d='M44.06 24.06 A30 30 0 0 1 75.94 55.94 A30 30 0 0 1 44.06 24.06 Z' fill='%230F9D8A'/%3E%3C/svg%3E">
 <style>
 /* Layout: a picture-led page. Hero = headline beside a TV showing Aroba's break card;
@@ -274,6 +274,25 @@ section{padding-block:104px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:28px;justify-content:center}
 .chip{font:500 12.5px var(--mono);padding:6px 10px;border-radius:8px;background:var(--surface-muted);color:var(--ink);border:1px solid var(--border)}
 
+/* AI */
+.ai-sec{background:var(--navy);color:var(--on-navy)}
+.ai-sec h2,.ai-sec h3{color:var(--on-navy)}
+.ai-sec .eyebrow{color:var(--brand-glow)}
+.ai-sec .lede{color:var(--on-navy-muted)}
+.ai-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
+@media (max-width:900px){.ai-cards{grid-template-columns:minmax(0,1fr)}}
+.ai-card{border-radius:18px;padding:28px;background:rgba(238,243,247,.05);border:1px solid rgba(238,243,247,.14);display:grid;gap:12px;align-content:start}
+.ai-card .ai-step{font:500 13px var(--mono);letter-spacing:.06em}
+.ai-card h3{font-size:24px}
+.ai-card ul{margin:0;padding-left:18px;display:grid;gap:8px;color:var(--on-navy-muted);font-size:15px}
+.ai-models{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.ai-models span{font:500 12px var(--mono);padding:4px 8px;border-radius:6px;border:1px solid rgba(238,243,247,.22);color:var(--on-navy)}
+.ai-band{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+@media (max-width:900px){.ai-band{grid-template-columns:minmax(0,1fr)}}
+.ai-band div{border-top:2px solid var(--brand-glow);padding-top:14px;display:grid;gap:4px}
+.ai-band b{font:600 18px var(--display);color:var(--on-navy)}
+.ai-band span{font-size:15px;color:var(--on-navy-muted)}
+
 /* PRODUCT */
 .product{background:var(--navy);color:var(--on-navy)}
 .product h2,.product h3{color:var(--on-navy)}
@@ -327,6 +346,7 @@ footer a{color:#EEF3F7}
     </a>
     <nav class="nav" aria-label="Main">
       <a href="#how">How it works</a>
+      <a href="#ai">The AI</a>
       <a href="#lab">The 2x2</a>
       <a href="#product">Product</a>
       <a href="#trust">Your content</a>
@@ -340,9 +360,9 @@ footer a{color:#EEF3F7}
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow teal">Break intelligence for CTV</p>
+        <p class="eyebrow teal">AI break intelligence for CTV</p>
         <h1>Where viewer <span class="focus">focus</span> meets brand <span class="fit">fit</span>.</h1>
-        <p class="lede">Aroba scores every CTV ad break, so platforms sell their best breaks at a premium and prove where ads ran.</p>
+        <p class="lede">Aroba's video AI watches the moments around every CTV ad break and scores each one, so platforms sell their best breaks at a premium and prove where ads ran.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="#pilot">Become a pilot partner</a>
           <a class="btn btn-quiet" href="#how">See how it works</a>
@@ -377,7 +397,7 @@ footer a{color:#EEF3F7}
           <div class="sec-head">
             <p class="eyebrow cobalt">How it works</p>
             <h2>Not every ad break is equal.</h2>
-            <p class="lede">A break right after the tense scene holds viewers. One after a slow scene loses them. Tap a break below to see how Aroba scores it.</p>
+            <p class="lede">A break right after the tense scene holds viewers. One after a slow scene loses them. Tap a break below to see how Aroba's AI scores it.</p>
           </div>
           <div class="break-btns" role="group" aria-label="Choose a break">
             <button class="bbtn" type="button" data-b="0" aria-pressed="false">Break 1</button>
@@ -446,6 +466,40 @@ footer a{color:#EEF3F7}
             <div><h3>Premium match</h3><p>Both high. Sold on top of what you sell today.</p></div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI -->
+  <section class="ai-sec" id="ai">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="eyebrow">The AI inside Aroba</p>
+        <h2>AI that watches every break, so you can price it.</h2>
+        <p class="lede">Specialist AI models read the minutes around each break. One engine turns what they find into two scores, and learns from your own viewing data.</p>
+      </div>
+      <div class="ai-cards">
+        <article class="ai-card">
+          <span class="ai-step" style="color:var(--intensity-soft)">01 · SEES AND HEARS</span>
+          <h3>Perception</h3>
+          <ul><li>Speech in any language, or your captions</li><li>On-screen text, faces and key characters</li><li>Visual mood, music swells, pace and cuts</li></ul>
+          <div class="ai-models" aria-label="Open models used"><span>Whisper</span><span>PaddleOCR</span><span>MediaPipe</span><span>FaceNet</span><span>CLIP</span><span>PANNs</span></div>
+        </article>
+        <article class="ai-card">
+          <span class="ai-step" style="color:var(--brand-glow)">02 · UNDERSTANDS</span>
+          <h3>Meaning</h3>
+          <ul><li>The story arc of the whole title</li><li>The moment before each break, from the Aroba Moment Standard</li><li>Brand safety mapped to GARM and IAB</li><li>One meaning layer across languages</li></ul>
+        </article>
+        <article class="ai-card">
+          <span class="ai-step" style="color:var(--amber)">03 · LEARNS</span>
+          <h3>Calibration</h3>
+          <ul><li>Fits its scoring to your own viewing data: drop-off, ad completion, return after the pod</li><li>A confidence on every score; thin evidence is never sold as premium</li><li>Reviewers check uncertain breaks, and corrections feed back</li></ul>
+        </article>
+      </div>
+      <div class="ai-band">
+        <div><b>Model-agnostic</b><span>Each model can be swapped as video AI improves.</span></div>
+        <div><b>Private by design</b><span>The AI runs in your cloud. Only scores leave.</span></div>
+        <div><b>Gets sharper</b><span>Every pilot adds break outcomes to learn from.</span></div>
       </div>
     </div>
   </section>
@@ -561,7 +615,7 @@ footer a{color:#EEF3F7}
     <div class="wrap">
       <div class="sec-head center">
         <p class="eyebrow teal">Your content</p>
-        <h2>Your video never leaves your cloud.</h2>
+        <h2>Our AI comes to your video. Your video never leaves your cloud.</h2>
         <p class="lede">Only scores and break metadata cross the line.</p>
       </div>
       <div class="flow">
